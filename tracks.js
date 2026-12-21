@@ -25,7 +25,7 @@ window.TRACKS = {
       },
       {
         "original": "Hypnos, Hypnos\nStill asleep inside it all",
-        "translation": "ヒュプノス\n\nまだ眠っている\nまだこの中にいる\n繭の奥深くで眠っている"
+        "translation": "ヒュプノス\nすべてまだ眠っている"
       },
       {
         "original": "We know nothing\nNothing at all",
@@ -33,7 +33,7 @@ window.TRACKS = {
       },
       {
         "original": "Hypnos, Hypnos\nSleeping deep inside the cocoon",
-        "translation": "ヒュプノス\n\n下りる道もない\n戻る道もない\nぼくらはまだ\nそのことさえ知らない"
+        "translation": "ヒュプノス\nまだ繭の奥深くで眠っている"
       },
       {
         "original": "No name, no clue\nNo point of view\nRunning fast\nStraight on through",
@@ -53,7 +53,7 @@ window.TRACKS = {
       },
       {
         "original": "Hypnos, Hypnos\nStill asleep inside it all",
-        "translation": "ヒュプノス\n\nまだ眠っている\nまだこの中にいる\n繭の奥深くで眠っている"
+        "translation": "ヒュプノス\n\nすべてまだ眠っている"
       },
       {
         "original": "We know nothing\nNothing at all",
@@ -61,7 +61,7 @@ window.TRACKS = {
       },
       {
         "original": "Hypnos, Hypnos\nSleeping deep inside the cocoon",
-        "translation": "ヒュプノス"
+        "translation": "ヒュプノス\nまだ繭の奥深くで眠っている"
       },
       {
         "original": "Right here now\nSide by side\nWe don’t even know it yet",
@@ -86,7 +86,7 @@ window.TRACKS = {
       },
       {
         "original": "Je n’ai pas su dire au revoir",
-        "translation": "さよならが言えなかった。"
+        "translation": "さよなら言えなかったな"
       },
       {
         "original": "明日は来ちゃう\nまだ、わからないまま\nそれでも\n明日は来ちゃう\nまだ、うまく言えない",
@@ -102,7 +102,7 @@ window.TRACKS = {
       },
       {
         "original": "Je crois que j’ai un peu grandi",
-        "translation": "少し大人になった気がする。"
+        "translation": "少し大人になった気がするよ"
       },
       {
         "original": "明日は来ちゃう\nまだ、知らないまま\nそれでも\n明日は来ちゃう\nまだ、うまく言えない",
@@ -330,11 +330,11 @@ window.TRACKS = {
       },
       {
         "original": "Hé, mi az?　あの鳥\nHé, mi az?　あの山",
-        "translation": "ねえ、あれは何？"
+        "translation": "ねー、あれなに？"
       },
       {
         "original": "Hé, mi az?　あの影\nHé, mi az?　あのかけら",
-        "translation": "ねえ、あれは何？"
+        "translation": "ねー、あれなに？"
       },
       {
         "original": "知らないものが\nまだいっぱいある",
@@ -342,7 +342,7 @@ window.TRACKS = {
       },
       {
         "original": "Induljunk!",
-        "translation": "出かけよう！"
+        "translation": "行こうよ！"
       },
       {
         "original": "出かけようよ\nあの丘の向こうへ行こうよ",
@@ -354,7 +354,7 @@ window.TRACKS = {
       },
       {
         "original": "Induljunk!",
-        "translation": "出かけよう！"
+        "translation": "行こうよ！"
       },
       {
         "original": "道はずっと続いてる\n今日はどこまで行けるかな",
@@ -382,11 +382,11 @@ window.TRACKS = {
       },
       {
         "original": "Hé, mi az?　あの海\nHé, mi az?　あの石",
-        "translation": "ねえ、あれは何？"
+        "translation": "ねー、あれなに？"
       },
       {
         "original": "Hé, mi az?　あの箱\nHé, mi az?　あの道",
-        "translation": "ねえ、あれは何？"
+        "translation": "ねー、あれなに？"
       },
       {
         "original": "知らないことが\nまだこんなにある",
@@ -394,7 +394,7 @@ window.TRACKS = {
       },
       {
         "original": "Induljunk!",
-        "translation": "出かけよう！"
+        "translation": "行こうよ！"
       },
       {
         "original": "出かけようよ\nあの丘の向こうへ行こうよ",
@@ -406,7 +406,7 @@ window.TRACKS = {
       },
       {
         "original": "Induljunk!",
-        "translation": "出かけよう！"
+        "translation": "行こうよ！"
       },
       {
         "original": "出かけようよ\nあの丘の向こうへ行こうよ",
@@ -418,7 +418,7 @@ window.TRACKS = {
       },
       {
         "original": "Induljunk!",
-        "translation": "出かけよう！"
+        "translation": "行こうよ！"
       },
       {
         "original": "道はずっと続いてる\n今日はどこまで行けるかな",
@@ -459,7 +459,7 @@ window.TRACKS = {
       },
       {
         "original": "J'ai envie de le revoir. Allez, salut !\nJe vous adore, tous les deux. Alors, je dirai pas pardon !",
-        "translation": "また会いたいな。じゃあ、またね！\n二人とも大好きだよ。だから、ごめんねは言わない！"
+        "translation": "また会いたいな。じゃーね！\n二人とも大好き。だからごめんねは言わないよ！"
       },
       {
         "original": "風といっしょに　駆け抜けてくんだ\nボクの風はもう　この手にないけれど\n風といっしょに　駆け抜けてくんだ\nボクの風を　この名前に変えて　先へ",
@@ -516,11 +516,11 @@ window.TRACKS = {
       },
       {
         "original": "Outside the window, rain, rain, rain keeps falling",
-        "translation": "窓の外では、雨が、雨が、雨が降り続く"
+        "translation": "窓の外で雨がずっと降ってる"
       },
       {
         "original": "Outside the window, rain, rain, rain keeps falling",
-        "translation": "窓の外では、雨が、雨が、雨が降り続く"
+        "translation": "窓の外で雨がずっと降ってる"
       },
       {
         "original": "少しずつ　変わらないこの毎日が\nほとんどの今は楽しい\nたぶんきっと",
