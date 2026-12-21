@@ -215,12 +215,17 @@ dialog::backdrop {background:#25354077;backdrop-filter:blur(3px)}
 }
 
 /* カクヨムでの読書ルート */
-.reading-routes {margin-top:46px}
-.route-panel {margin-top:22px;padding:6px 26px;background:var(--paper);border:1px solid #fff;border-radius:15px;box-shadow:0 3px 16px #2d43530b}
-.reading-route {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center;gap:24px;padding:24px 0}
-.reading-route + .reading-route {border-top:1px solid var(--line)}
-.route-heading h4 {font-size:1rem;line-height:1.5}
-.route-heading p {font-size:.82rem;color:var(--muted);margin-top:5px;line-height:1.7}
+.platform-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+.platform.featured {grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:start;gap:32px}
+.platform-details {min-width:0;display:flex;flex-direction:column}
+.reading-routes {min-width:0;border-left:1px solid var(--line);padding-left:32px}
+.reading-routes-heading h4 {font-size:1.1rem;line-height:1.5}
+.reading-routes-heading p {font-size:.82rem;color:var(--muted);margin-top:5px;line-height:1.7}
+.route-panel {margin-top:16px}
+.reading-route {display:grid;gap:12px;padding:16px 0}
+.reading-route + .reading-route {border-top:1px solid var(--line);margin-top:4px}
+.route-heading h5 {margin:0;font-size:.94rem;line-height:1.5}
+.route-heading p {font-size:.82rem;color:var(--muted);margin-top:3px;line-height:1.7}
 .route-steps {list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .route-steps li {position:relative;min-width:0}
 .route-steps a {display:block;text-align:center;background:var(--ground);border:1px solid #fff;border-radius:10px;padding:10px 4px;line-height:1.5;font-weight:700;box-shadow:3px 3px 8px #dce1e4,-3px -3px 8px #fff}
@@ -228,14 +233,17 @@ dialog::backdrop {background:#25354077;backdrop-filter:blur(3px)}
 .route-steps a:hover {background:#fff;color:var(--accent)}
 .route-arrow {position:absolute;top:50%;left:100%;width:24px;text-align:center;transform:translateY(-50%);color:var(--muted);pointer-events:none}
 @media (max-width:900px) {
-  .reading-route {grid-template-columns:1fr;gap:15px}
+  .platform.featured {gap:24px}
+  .reading-routes {padding-left:24px}
+  .route-steps {gap:14px}
+  .route-arrow {width:14px;font-size:.8rem}
 }
 @media (max-width:680px) {
-  .reading-routes {margin-top:34px}
-  .route-panel {margin-top:16px;padding:2px 14px}
-  .reading-route {padding:18px 0;gap:14px}
-  .route-steps {gap:14px}
+  .platform-grid {grid-template-columns:1fr}
+  .platform.featured {grid-column:auto;grid-template-columns:1fr;gap:20px}
+  .reading-routes {border-left:0;border-top:1px solid var(--line);padding:20px 0 0}
+  .route-panel {margin-top:12px}
+  .reading-route {padding:12px 0;gap:12px}
   .route-steps a {padding:9px 2px;font-size:.9rem}
   .route-steps a span {font-size:.7rem}
-  .route-arrow {width:14px;font-size:.8rem}
 }
