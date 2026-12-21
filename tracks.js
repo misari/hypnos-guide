@@ -53,7 +53,7 @@ window.TRACKS = {
       },
       {
         "original": "Hypnos, Hypnos\nStill asleep inside it all",
-        "translation": "ヒュプノス\n\nすべてまだ眠っている"
+        "translation": "ヒュプノス\nすべてまだ眠っている"
       },
       {
         "original": "We know nothing\nNothing at all",
@@ -86,7 +86,7 @@ window.TRACKS = {
       },
       {
         "original": "Je n’ai pas su dire au revoir",
-        "translation": "さよなら言えなかったな"
+        "translation": "（さよなら言えなかったな）"
       },
       {
         "original": "明日は来ちゃう\nまだ、わからないまま\nそれでも\n明日は来ちゃう\nまだ、うまく言えない",
@@ -102,7 +102,7 @@ window.TRACKS = {
       },
       {
         "original": "Je crois que j’ai un peu grandi",
-        "translation": "少し大人になった気がするよ"
+        "translation": "（少し大人になったかも）"
       },
       {
         "original": "明日は来ちゃう\nまだ、知らないまま\nそれでも\n明日は来ちゃう\nまだ、うまく言えない",
@@ -135,11 +135,11 @@ window.TRACKS = {
     "lyrics": [
       {
         "original": "This is a morning I don't know\nI've come a long, long way\nI think that's really true",
-        "translation": "見慣れない朝　遠くまで来た\nきっとそうなんだ"
+        "translation": "見慣れない朝\n遠くまで来た\nきっとそうなんだ"
       },
       {
         "original": "New clothes and a new me\nWrapped inside a cocoon\nI don't know",
-        "translation": "あたらしい服と　あたらしい僕が\nしらない繭に　包まれているんだ"
+        "translation": "あたらしい服と　あたらしい僕が\nしらない繭に\n包まれているんだ"
       },
       {
         "original": "Let me stay here forever\nIs it okay if I stay here?\nI wanna go where you're going",
@@ -151,11 +151,11 @@ window.TRACKS = {
       },
       {
         "original": "This is a morning that I know\nI've made it all this way\nI think I can keep trying",
-        "translation": "見慣れた朝　ここまで来た\nがんばれる気がする"
+        "translation": "見慣れた朝\nここまで来た\nがんばれる気がする"
       },
       {
         "original": "The voices I know, the everyday me\nWrapped inside this cocoon\nEvery day",
-        "translation": "なじんだ声と　毎日の僕が\n繭の中で　包まれているんだ"
+        "translation": "なじんだ声と　過ごしてきた僕が\n繭の中で　包まれているんだ\n毎日"
       },
       {
         "original": "I'll stay right here, always\nHere, I can stand on my own\nI wanna keep walking right beside you",
@@ -167,7 +167,7 @@ window.TRACKS = {
       },
       {
         "original": "Was it a dream?\nAm I sleeping inside a dream?",
-        "translation": "夢だったかな\n夢の中で眠っているかな"
+        "translation": "夢だったかな\n夢の中で眠っているのかな"
       },
       {
         "original": "But here inside my hands\nLittle by little, the things I care about\nKeep stacking up",
@@ -183,7 +183,7 @@ window.TRACKS = {
       },
       {
         "original": "Together",
-        "translation": ""
+        "translation": "いっしょに"
       }
     ]
   },
@@ -216,7 +216,7 @@ window.TRACKS = {
       },
       {
         "original": "Please don’t\nPlease don’t",
-        "translation": "お願い　やめて"
+        "translation": "お願い　やめて\nねえ、やめてよ"
       },
       {
         "original": "I can still keep trying\nI can still hold it all\nI know that you are kind\nI know, I always knew",
@@ -224,7 +224,7 @@ window.TRACKS = {
       },
       {
         "original": "Please don’t\nPlease don’t",
-        "translation": "お願い　やめて"
+        "translation": "お願い　やめて\nねえ、やめてよ"
       },
       {
         "original": "No\nMaybe it’s okay",
@@ -244,7 +244,7 @@ window.TRACKS = {
       },
       {
         "original": "Thank you\nSoftly\nThank you",
-        "translation": "ありがと\nうん　ありがと"
+        "translation": "ありがと\nうん\nありがと"
       },
       {
         "original": "I’m still scared\nBut I wanna stay right here",
@@ -273,7 +273,7 @@ window.TRACKS = {
       },
       {
         "original": "Even if this isn’t our last goodbye",
-        "translation": "これが最後のさよならではないとしても。"
+        "translation": "（これが最後のお別れじゃないとしても）"
       },
       {
         "original": "きみに会えてよかった\nきみに会えてたらよかった\nもっと早ければ",
@@ -285,7 +285,7 @@ window.TRACKS = {
       },
       {
         "original": "Even if we’re not the same, you and I",
-        "translation": "君とぼくがもう同じではないとしても。"
+        "translation": "（君とぼくがもう同じじゃなくても）"
       },
       {
         "original": "きみに会えてよかった\nきみに会えてたらよかった\nもっと早ければ\nもっと",
@@ -330,11 +330,11 @@ window.TRACKS = {
       },
       {
         "original": "Hé, mi az?　あの鳥\nHé, mi az?　あの山",
-        "translation": "ねー、あれなに？"
+        "translation": "（ねー、あれなに？）"
       },
       {
         "original": "Hé, mi az?　あの影\nHé, mi az?　あのかけら",
-        "translation": "ねー、あれなに？"
+        "translation": ""
       },
       {
         "original": "知らないものが\nまだいっぱいある",
@@ -342,7 +342,7 @@ window.TRACKS = {
       },
       {
         "original": "Induljunk!",
-        "translation": "行こうよ！"
+        "translation": "（行こうよ！）"
       },
       {
         "original": "出かけようよ\nあの丘の向こうへ行こうよ",
@@ -354,7 +354,7 @@ window.TRACKS = {
       },
       {
         "original": "Induljunk!",
-        "translation": "行こうよ！"
+        "translation": ""
       },
       {
         "original": "道はずっと続いてる\n今日はどこまで行けるかな",
@@ -382,11 +382,11 @@ window.TRACKS = {
       },
       {
         "original": "Hé, mi az?　あの海\nHé, mi az?　あの石",
-        "translation": "ねー、あれなに？"
+        "translation": "（ねー、あれなに？）"
       },
       {
         "original": "Hé, mi az?　あの箱\nHé, mi az?　あの道",
-        "translation": "ねー、あれなに？"
+        "translation": ""
       },
       {
         "original": "知らないことが\nまだこんなにある",
@@ -394,7 +394,7 @@ window.TRACKS = {
       },
       {
         "original": "Induljunk!",
-        "translation": "行こうよ！"
+        "translation": "（行こうよ！）"
       },
       {
         "original": "出かけようよ\nあの丘の向こうへ行こうよ",
@@ -402,11 +402,11 @@ window.TRACKS = {
       },
       {
         "original": "Akit kedvelek\nMenjünk el hozzá",
-        "translation": "好きな人に\n会いに行こう。"
+        "translation": "（大好きな人に\n会いに行こう）"
       },
       {
         "original": "Induljunk!",
-        "translation": "行こうよ！"
+        "translation": ""
       },
       {
         "original": "出かけようよ\nあの丘の向こうへ行こうよ",
@@ -418,7 +418,7 @@ window.TRACKS = {
       },
       {
         "original": "Induljunk!",
-        "translation": "行こうよ！"
+        "translation": "（行こうよ！）"
       },
       {
         "original": "道はずっと続いてる\n今日はどこまで行けるかな",
@@ -459,7 +459,7 @@ window.TRACKS = {
       },
       {
         "original": "J'ai envie de le revoir. Allez, salut !\nJe vous adore, tous les deux. Alors, je dirai pas pardon !",
-        "translation": "また会いたいな。じゃーね！\n二人とも大好き。だからごめんねは言わないよ！"
+        "translation": "（また会いたいな。じゃーね！\n二人とも大好き。だからごめんねは言わないよ！）"
       },
       {
         "original": "風といっしょに　駆け抜けてくんだ\nボクの風はもう　この手にないけれど\n風といっしょに　駆け抜けてくんだ\nボクの風を　この名前に変えて　先へ",
