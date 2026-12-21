@@ -38,7 +38,7 @@ const parts = [
     ]
   },
   {
-    number:'第四部', title:'翡翠編', cover:null,
+    number:'第四部', title:'翡翠編', cover:'assets/covers/part-4.png',
     url:'https://kakuyomu.jp/works/11054822666736637858',
     events:[{ stage:'読み始めるとき', items:[song('04-01')] }]
   }
