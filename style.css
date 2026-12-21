@@ -91,7 +91,7 @@ h1 {font-size:clamp(2.15rem,4.8vw,3.8rem);letter-spacing:.035em;line-height:1.35
 .music-card {cursor:pointer}
 .music-card:hover {border-color:#c4d1d7;background:#fff}
 .music-card:active {box-shadow:inset 2px 2px 5px #e0e4e7}
-.jacket {width:64px;height:64px;aspect-ratio:1;object-fit:cover;flex:none;border-radius:6px}
+.jacket {width:96px;height:96px;aspect-ratio:1;object-fit:cover;flex:none;border-radius:6px}
 .card-info {display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
 .category {font-size:.72rem;color:var(--muted);font-weight:500;letter-spacing:.05em}
 .card-title {font-size:1rem;line-height:1.42;font-weight:650}
@@ -113,7 +113,7 @@ dialog::backdrop {background:#25354077;backdrop-filter:blur(3px)}
 .dialog-inner {display:flex;flex-direction:column;width:100%;min-width:0;max-height:inherit}
 .dialog-header {flex:none;padding:23px 27px 18px;border-bottom:1px solid var(--line);background:var(--paper)}
 .now-playing {display:flex;align-items:center;gap:17px;margin-bottom:17px}
-#song-jacket {width:76px;height:76px;object-fit:cover;border-radius:7px;flex:none}
+#song-jacket {width:128px;height:128px;object-fit:cover;border-radius:7px;flex:none}
 .song-info {min-width:0;flex:1}
 #song-type {font-size:.76rem;color:var(--muted);margin-bottom:3px}
 #song-title {font-size:1.35rem;line-height:1.35;overflow-wrap:anywhere}
@@ -166,7 +166,7 @@ dialog::backdrop {background:#25354077;backdrop-filter:blur(3px)}
   .events::before{left:5px}
   .event::before{left:-25px}
   .music-card,.story-card{padding:11px;gap:10px}
-  .jacket{width:54px;height:54px}
+  .jacket{width:80px;height:80px}
   .card-title{font-size:.91rem}
   .action-caption{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
   .play-icon{width:34px;height:34px}
@@ -176,7 +176,7 @@ dialog::backdrop {background:#25354077;backdrop-filter:blur(3px)}
   dialog{width:calc(100% - 20px);max-height:92vh;max-height:92dvh;border-radius:16px}
   .dialog-header{padding:17px 16px 13px}
   .now-playing{gap:12px;margin-bottom:11px}
-  #song-jacket{width:58px;height:58px}
+  #song-jacket{width:96px;height:96px}
   #song-title{font-size:1.14rem}
   .lyrics-scroll{padding:18px 17px 24px}
   .bilingual .stanza{display:block;margin-bottom:26px}
