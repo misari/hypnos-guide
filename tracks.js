@@ -9,63 +9,63 @@ window.TRACKS = {
     "lyrics": [
       {
         "original": "No map, no sign\nNo reason why\nRunning blind\nStill alive",
-        "translation": "地図もない　道しるべもない\n理由だってわからない\n手探りで走る\nまだ生きている"
+        "translation": "地図もない　標識もない\n理由なんてわからない\n何もわからないまま走ってる\nそれでもちゃんと生きてる"
       },
       {
         "original": "Cut through the noise\nInto the light\nWe don’t know\nWe don’t mind",
-        "translation": "雑音を切り裂いて\n光の中へ\nぼくらは知らない\n気にもしていない"
+        "translation": "雑音を突っ切って\n光のほうへ\nぼくらは知らない\n気にもしてない"
       },
       {
         "original": "Grow up\nAnd we’re done\nNo more staying side by side",
-        "translation": "大人になったら\nそれでおしまい\nもう隣同士ではいられない"
+        "translation": "大人になったら\nぼくらは終わり\nもう並んではいられない"
       },
       {
         "original": "We know nothing\nNothing at all",
-        "translation": "ぼくらは何も知らない\n何ひとつ"
+        "translation": "ぼくらは何も知らない\nほんとうに何ひとつ"
       },
       {
         "original": "Hypnos, Hypnos\nStill asleep inside it all",
-        "translation": "ヒュプノス、ヒュプノス\nすべての中でまだ眠っている"
+        "translation": "ヒュプノス\n\nまだ眠っている\nまだこの中にいる\n繭の奥深くで眠っている"
       },
       {
         "original": "We know nothing\nNothing at all",
-        "translation": "ぼくらは何も知らない\n何ひとつ"
+        "translation": "ぼくらは何も知らない\nほんとうに何ひとつ"
       },
       {
         "original": "Hypnos, Hypnos\nSleeping deep inside the cocoon",
-        "translation": "ヒュプノス、ヒュプノス\n繭の奥深くで眠っている"
+        "translation": "ヒュプノス\n\n下りる道もない\n戻る道もない\nぼくらはまだ\nそのことさえ知らない"
       },
       {
         "original": "No name, no clue\nNo point of view\nRunning fast\nStraight on through",
-        "translation": "名前もない　手がかりもない\n自分の見方さえない\n速く走る\nまっすぐ駆け抜ける"
+        "translation": "名前もない　手がかりもない\n見方さえまだ知らない\nただ速く\nまっすぐ突っ切っていく"
       },
       {
         "original": "Out of the dark\nInto the blue\nWe don’t know\nWhat we’ll lose",
-        "translation": "闇を抜けて\n青の中へ\nぼくらは知らない\n何を失うのか"
+        "translation": "暗闇の外へ\n青の中へ\nぼくらはまだ知らない\n何を失うのかも"
       },
       {
         "original": "Grow up\nAnd we’re done\nNo more staying side by side",
-        "translation": "大人になったら\nそれでおしまい\nもう隣同士ではいられない"
+        "translation": "大人になったら\nぼくらは終わり\nもう並んではいられない"
       },
       {
         "original": "We know nothing\nNothing at all",
-        "translation": "ぼくらは何も知らない\n何ひとつ"
+        "translation": "ぼくらは何も知らない\nほんとうに何ひとつ"
       },
       {
         "original": "Hypnos, Hypnos\nStill asleep inside it all",
-        "translation": "ヒュプノス、ヒュプノス\nすべての中でまだ眠っている"
+        "translation": "ヒュプノス\n\nまだ眠っている\nまだこの中にいる\n繭の奥深くで眠っている"
       },
       {
         "original": "We know nothing\nNothing at all",
-        "translation": "ぼくらは何も知らない\n何ひとつ"
+        "translation": "ぼくらは何も知らない\nほんとうに何ひとつ"
       },
       {
         "original": "Hypnos, Hypnos\nSleeping deep inside the cocoon",
-        "translation": "ヒュプノス、ヒュプノス\n繭の奥深くで眠っている"
+        "translation": "ヒュプノス"
       },
       {
         "original": "Right here now\nSide by side\nWe don’t even know it yet",
-        "translation": "今ここで\n隣り合って\nぼくらはまだそれさえ知らない"
+        "translation": "今ここで\n並んだまま\nぼくらはまだ\nそのことさえ知らない"
       }
     ]
   },
@@ -135,55 +135,55 @@ window.TRACKS = {
     "lyrics": [
       {
         "original": "This is a morning I don't know\nI've come a long, long way\nI think that's really true",
-        "translation": "知らない朝が来た\nずっと遠くまで来たんだ\n本当にそうなんだと思う"
+        "translation": "見慣れない朝　遠くまで来た\nきっとそうなんだ"
       },
       {
         "original": "New clothes and a new me\nWrapped inside a cocoon\nI don't know",
-        "translation": "新しい服と新しいぼく\n繭の中に包まれて\nわからない"
+        "translation": "あたらしい服と　あたらしい僕が\nしらない繭に　包まれているんだ"
       },
       {
         "original": "Let me stay here forever\nIs it okay if I stay here?\nI wanna go where you're going",
-        "translation": "ずっとここにいさせて\nここにいてもいい？\n君が行くところへ行きたい"
+        "translation": "ここにいさせて　ずっと\nここにいて　許される？\nおなじ先へいきたいんだ"
       },
       {
         "original": "Let me stay here forever\nIs it okay if I stay here?\nI wanna go where you're going\nTogether",
-        "translation": "ずっとここにいさせて\nここにいてもいい？\n君が行くところへ行きたい\n一緒に"
+        "translation": "ここにいさせて　ずっと\nここにいて　許される？\nおなじ先へいきたいんだ\nいっしょに"
       },
       {
         "original": "This is a morning that I know\nI've made it all this way\nI think I can keep trying",
-        "translation": "知っている朝が来た\nここまで来られたんだ\n頑張り続けられると思う"
+        "translation": "見慣れた朝　ここまで来た\nがんばれる気がする"
       },
       {
         "original": "The voices I know, the everyday me\nWrapped inside this cocoon\nEvery day",
-        "translation": "聞き慣れた声、いつものぼく\nこの繭の中に包まれて\n毎日"
+        "translation": "なじんだ声と　毎日の僕が\n繭の中で　包まれているんだ"
       },
       {
         "original": "I'll stay right here, always\nHere, I can stand on my own\nI wanna keep walking right beside you",
-        "translation": "ずっとここにいるよ\nここなら自分の足で立てる\n君のすぐ隣を歩き続けたい"
+        "translation": "ここにいるから　ずっと\nここにいて　一人で立てる\n隣を歩いていきたいんだ"
       },
       {
         "original": "I'll stay right here, always\nHere, I can stand on my own\nI wanna keep walking right beside you\nTogether",
-        "translation": "ずっとここにいるよ\nここなら自分の足で立てる\n君のすぐ隣を歩き続けたい\n一緒に"
+        "translation": "ここにいるから　ずっと\nここにいて　一人で立てる\n隣を歩いていきたいんだ\nいっしょに"
       },
       {
         "original": "Was it a dream?\nAm I sleeping inside a dream?",
-        "translation": "夢だったのかな？\nぼくは夢の中で眠っているのかな？"
+        "translation": "夢だったかな\n夢の中で眠っているかな"
       },
       {
         "original": "But here inside my hands\nLittle by little, the things I care about\nKeep stacking up",
-        "translation": "でもこの手の中には\n大切なものが少しずつ\n積み重なっていく"
+        "translation": "でもこの手のなかに\nすこしずつ大事なものは\n重なっていくんだ"
       },
       {
         "original": "Let me stay here forever\nIs it okay if I stay here?\nI wanna go where you're going",
-        "translation": "ずっとここにいさせて\nここにいてもいい？\n君が行くところへ行きたい"
+        "translation": "ここにいさせて　ずっと\nここにいて　許される？\nおなじ先へいきたいんだ"
       },
       {
         "original": "I'll stay right here, always\nHere, I can stand on my own\nI wanna keep walking right beside you\nTogether",
-        "translation": "ずっとここにいるよ\nここなら自分の足で立てる\n君のすぐ隣を歩き続けたい\n一緒に"
+        "translation": "ここにいるから　ずっと\nここにいて　一人で立てる\n隣を歩いていきたいんだ\nいっしょに"
       },
       {
         "original": "Together",
-        "translation": "一緒に"
+        "translation": ""
       }
     ]
   },
@@ -196,59 +196,59 @@ window.TRACKS = {
     "lyrics": [
       {
         "original": "Is it bad to be good?\nIs it bad if I try?\nI just wanna keep us safe\nThat’s all I wanna do",
-        "translation": "いい子でいるのは悪いこと？\n頑張るのは悪いこと？\nただぼくらを守りたい\nそれだけなんだ"
+        "translation": "ちゃんとしてるって　悪いこと？\nがんばってたら　ダメ？\nぼくはただ　守りたいだけ\nそれだけなの"
       },
       {
         "original": "I gotta keep on trying\nI gotta do things right\nI just wanna keep us safe\nDon’t want one more goodbye",
-        "translation": "もっと頑張らなきゃ\nちゃんとやらなきゃ\nただぼくらを守りたい\nもうさよならはしたくない"
+        "translation": "ぼくは　がんばらなきゃ\nちゃんと　やらなきゃ\nぼくは　守りたいだけ\n誰とも　もう離れたくないから"
       },
       {
         "original": "No, is that really all?\nNo, is that really why?\nI just wanna keep my place\nThe place where I belong",
-        "translation": "いや、本当にそれだけ？\nいや、本当にそのため？\nただぼくの居場所を守りたい\nぼくがいられる場所を"
+        "translation": "ううん　ほんとにそれだけ？\nほんとに　それが理由？\nぼくは　ここを守りたい\nぼくがいてもいい　ここを"
       },
       {
         "original": "I gotta keep it standing\nI gotta hold on tight\nI just wanna stay right here\nWith you and everyone",
-        "translation": "ここを守り抜かなきゃ\nしっかり握っていなきゃ\nただここにいたい\n君とみんなと一緒に"
+        "translation": "ここを　守り続けなきゃ\nしっかり　つかんでいなきゃ\nぼくは　ここにいたいんだ\n君たちと　みんなと一緒に"
       },
       {
         "original": "But you always untie me\nYou make my shoulders soft\nYou make my fingers open\nYou make my tears go soft",
-        "translation": "でも君はいつもぼくをほどいていく\n肩の力を抜かせて\n指を開かせて\n涙までやさしくほどいていく"
+        "translation": "なのに君は　いつもぼくを解く\nぼくの肩を　ゆるめる\n握りしめた手を　ひらかせる\nぼくの涙まで　ゆるめる"
       },
       {
         "original": "Please don’t\nPlease don’t",
-        "translation": "お願い、やめて\nお願い、やめて"
+        "translation": "お願い　やめて"
       },
       {
         "original": "I can still keep trying\nI can still hold it all\nI know that you are kind\nI know, I always knew",
-        "translation": "まだ頑張れる\nまだ全部抱えていられる\n君がやさしいことは知っている\n知ってる、ずっと前から"
+        "translation": "ぼくは　がんばれる\nまだ　抱えていられるよ\n君たちが優しいことは　知ってる\n知ってるよ　ずっと知ってた"
       },
       {
         "original": "Please don’t\nPlease don’t",
-        "translation": "お願い、やめて\nお願い、やめて"
+        "translation": "お願い　やめて"
       },
       {
         "original": "No\nMaybe it’s okay",
-        "translation": "いや\n大丈夫なのかもしれない"
+        "translation": "ううん\nもしかしたら　いいのかも"
       },
       {
         "original": "Maybe I can stop\nJust for a little while\nMaybe I can put it down\nJust a little",
-        "translation": "少しだけ\n頑張るのをやめても\n少しだけ\n抱えているものを下ろしても"
+        "translation": "ちょっとだけ\n休んでもいいのかも\nちょっとだけなら\nこの気持ちを置いていいのかも"
       },
       {
         "original": "You’re still untying me\nMaking my shoulders soft\nOpening my hands\nLetting my tears come slow",
-        "translation": "君はまだぼくをほどいている\n肩の力を抜かせて\n手を開かせて\nゆっくり涙を流させてくれる"
+        "translation": "君はまだ　ぼくを解いている\nぼくの肩を　ゆるめて\n握りしめた手を　ひらかせて\n涙をちょっぴり　落とそうとする"
       },
       {
         "original": "I’m still scared inside\nFeels like it all might break\nBut maybe I can just be me\nAnd still stay here with you",
-        "translation": "まだ心の中では怖い\n全部壊れてしまいそう\nでも、ぼくはぼくのままで\n君とここにいられるのかもしれない"
+        "translation": "ぼくはまだ　こわいんだ\n全部　壊れちゃう気がする\nでも　ただのぼくでいてもいいのかも\nそれでも君と　ここにいていいのかも"
       },
       {
         "original": "Thank you\nSoftly\nThank you",
-        "translation": "ありがとう\nそっと\nありがとう"
+        "translation": "ありがと\nうん　ありがと"
       },
       {
         "original": "I’m still scared\nBut I wanna stay right here",
-        "translation": "まだ怖い\nでもここにいたい"
+        "translation": "ぼくはまだ　怖い\nでも　ここにいたい"
       },
       {
         "original": "Thank you",
@@ -256,7 +256,7 @@ window.TRACKS = {
       },
       {
         "original": "’Cause I still wanna be here\nWith you...",
-        "translation": "だってまだここにいたいから\n君と……"
+        "translation": "だってぼくは　まだここにいたい\n君たちと……"
       }
     ]
   },
