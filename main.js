@@ -21,6 +21,7 @@ const parts = [
     url:'https://kakuyomu.jp/works/2912051602150909507',
     events:[
       { stage:'読み始めるとき', items:[song('02-01')] },
+      { stage:'プロローグ 読了後', items:[song('02-04')] },
       { stage:'第15話 読了後', items:[song('02-03')] },
       { stage:'第二部 読了後', items:[song('02-02')] }
     ]

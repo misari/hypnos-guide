@@ -187,6 +187,91 @@ window.TRACKS = {
       }
     ]
   },
+  "02-04": {
+    "title": "Show Me Your Face",
+    "type": "挿入歌",
+    "audio": "assets/audio/02-04.mp3",
+    "jacket": "assets/jackets/02-04.png",
+    "language": "en",
+    "lyrics": [
+      {
+        "original": "Show me your face\nI wanna remember it",
+        "translation": "顔みせて\n覚えておきたいから"
+      },
+      {
+        "original": "Show me your face\nMaybe I won’t\nsee you again",
+        "translation": "顔みせて\nたぶんもう\n会えないから"
+      },
+      {
+        "original": "Show me your face\nYou gotta stay here\nin this room",
+        "translation": "顔みせて\nお前は\nここにいるんだもんな"
+      },
+      {
+        "original": "Show me your face\nJust a little smile\nthat’s enough",
+        "translation": "顔みせて\nできれば笑った顔みせて\nできれば"
+      },
+      {
+        "original": "You’re crying",
+        "translation": "泣いてる？"
+      },
+      {
+        "original": "I saw you there\nright beside me\nAnd now I’m going\njust one step",
+        "translation": "ずっと\n隣にいたもんな\nもう　俺はさ\nいっこ先に行くだけ"
+      },
+      {
+        "original": "Don’t cry\nIt makes things\na little hard",
+        "translation": "泣くなよ\nちょっと\n困っちゃうなあ"
+      },
+      {
+        "original": "That’s all",
+        "translation": "俺はただ"
+      },
+      {
+        "original": "I’m just going\none step first",
+        "translation": "俺はさ\nいっこ先に行くだけ"
+      },
+      {
+        "original": "Mm...\nmm...",
+        "translation": ""
+      },
+      {
+        "original": "You’re still crying",
+        "translation": "なあ泣いてる？"
+      },
+      {
+        "original": "I know\nYou were there\nthe whole time",
+        "translation": "うん　わかってる\nお前はずっと\nそこにいるんだもんな"
+      },
+      {
+        "original": "It’s only\none step",
+        "translation": "ほんの\nいっこ先だよ"
+      },
+      {
+        "original": "Don’t cry\nI’m not good\nat this\nI don’t know\nwhat to say",
+        "translation": "泣くなよ\nこまったな\nなんて言えばいいのか\nわかんないな"
+      },
+      {
+        "original": "It’s just\none step",
+        "translation": "俺はさ\nいっこ先に行くだけ"
+      },
+      {
+        "original": "Show me your face\nI wanna remember it",
+        "translation": "顔みせて\n覚えておきたいから"
+      },
+      {
+        "original": "Show me your face\nJust a little smile\nthat’s enough",
+        "translation": "顔みせて\nできれば笑った顔みせて\nできれば"
+      },
+      {
+        "original": "Show me your face\n...",
+        "translation": "顔みせて"
+      },
+      {
+        "original": "Yeah\nthat’s enough",
+        "translation": "うん\nわかってるよ"
+      }
+    ]
+  },
   "02-03": {
     "title": "Is it bad if I’m good?",
     "type": "挿入歌",
