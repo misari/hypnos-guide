@@ -247,3 +247,36 @@ dialog::backdrop {background:#25354077;backdrop-filter:blur(3px)}
   .route-steps a {padding:9px 2px;font-size:.9rem}
   .route-steps a span {font-size:.7rem}
 }
+
+/* 読者から寄せられた言葉 */
+.reader-words {padding-bottom:40px}
+.review-list,.review-group {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.review-quote {margin:0;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:12px 0}
+.review-quote blockquote {margin:0;font-size:1.02rem;font-weight:650;line-height:1.8;letter-spacing:.025em}
+.review-quote figcaption {font-size:.8rem;color:var(--muted);text-align:right}
+.review-viewport.is-enhanced {display:grid}
+.review-group {grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(4px);pointer-events:none;transition:opacity .7s ease,transform .7s ease,visibility 0s linear .7s}
+.review-group.is-active {opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto;transition:opacity .7s ease,transform .7s ease,visibility 0s}
+.review-controls {display:flex;align-items:center;justify-content:center;gap:7px;margin:17px 0 0;color:var(--muted)}
+.review-controls[hidden] {display:none}
+.review-control,.review-dot {border:0;background:transparent;color:var(--muted);cursor:pointer;width:34px;height:34px;display:grid;place-items:center;padding:0;border-radius:6px;line-height:1}
+.review-control {font-size:1.2rem}
+.review-toggle {font-size:.83rem}
+.review-control:hover,.review-dot:hover {color:var(--accent);background:#e7ebee}
+.review-dots {display:flex;align-items:center;gap:0}
+.review-dot::before {content:"";display:block;background:#bfcbd1;width:6px;height:6px;border-radius:50%}
+.review-dot[aria-current="true"]::before {background:var(--accent);width:8px;height:8px}
+.reader-note {border-top:1px solid var(--line);margin-top:30px;padding-top:20px;font-size:.85rem;line-height:1.85}
+.reader-note a {color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.author-note {font-style:italic;font-size:.82rem;color:var(--muted);max-width:780px;margin-top:10px}
+@media (max-width:680px) {
+  .review-list,.review-group {grid-template-columns:1fr;gap:14px}
+  .review-quote {padding:7px 0;gap:10px}
+  .review-quote blockquote {font-size:.98rem}
+  .review-quote figcaption {font-size:.77rem}
+  .reader-note {margin-top:23px;padding-top:17px}
+  .reader-words {padding-bottom:28px}
+}
+@media (prefers-reduced-motion:reduce) {
+  .review-group,.review-group.is-active {transition:none;transform:none}
+}
