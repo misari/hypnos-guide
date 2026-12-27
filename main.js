@@ -165,3 +165,90 @@ dialog.addEventListener('close',()=>{
   opener?.focus({preventScroll:true}); opener=null;
 });
 player.addEventListener('error',()=>{ if(dialog.open&&player.hasAttribute('src')) error.hidden=false; });
+
+/* Reader reviews - progressive enhancement */
+(() => {
+  const section = document.getElementById('reader-words');
+  if (!section) return;
+  const viewport = section.querySelector('.review-viewport');
+  const source = viewport.querySelector('.review-list');
+  const quotes = Array.from(source.children);
+  const controls = section.querySelector('.review-controls');
+  const dots = controls.querySelector('.review-dots');
+  const prev = controls.querySelector('.review-prev');
+  const next = controls.querySelector('.review-next');
+  const toggle = controls.querySelector('.review-toggle');
+  const small = window.matchMedia('(max-width:680px)');
+  const reduced = window.matchMedia('(prefers-reduced-motion:reduce)');
+  let pages = [], page = 0, size = 0, timer = null;
+  let playing = !reduced.matches, inView = false, hovered = false;
+
+  function stopTimer() { clearTimeout(timer); timer = null; }
+  function schedule() {
+    stopTimer();
+    if (playing && inView && !hovered && !document.hidden && pages.length > 1) {
+      timer = setTimeout(() => show(page + 1), 9000);
+    }
+  }
+  function updateToggle() {
+    toggle.textContent = playing ? 'Ⅱ' : '▶';
+    toggle.setAttribute('aria-label', playing ? '自動切り替えを停止' : '自動切り替えを再生');
+    viewport.setAttribute('aria-live', playing ? 'off' : 'polite');
+  }
+  function show(index) {
+    page = ((index % pages.length) + pages.length) % pages.length;
+    pages.forEach((group, i) => {
+      group.classList.toggle('is-active', i === page);
+      group.setAttribute('aria-hidden', String(i !== page));
+    });
+    Array.from(dots.children).forEach((dot, i) => {
+      if (i === page) dot.setAttribute('aria-current', 'true');
+      else dot.removeAttribute('aria-current');
+    });
+    schedule();
+  }
+  function render() {
+    const oldFirst = page * size;
+    size = small.matches ? 2 : 3;
+    pages = [];
+    dots.replaceChildren();
+    for (let i = 0; i < quotes.length; i += size) {
+      const group = document.createElement('div');
+      group.className = 'review-group';
+      group.setAttribute('aria-hidden', 'true');
+      for (let j = 0; j < size; j++) group.append(quotes[(i + j) % quotes.length].cloneNode(true));
+      pages.push(group);
+      const dot = document.createElement('button');
+      dot.className = 'review-dot';
+      dot.type = 'button';
+      dot.setAttribute('aria-label', 'レビュー ' + pages.length + ' ページ目');
+      const index = pages.length - 1;
+      dot.addEventListener('click', () => { playing = false; updateToggle(); show(index); });
+      dots.append(dot);
+    }
+    viewport.replaceChildren(...pages);
+    viewport.classList.add('is-enhanced');
+    show(Math.min(Math.floor(oldFirst / size), pages.length - 1));
+  }
+  prev.addEventListener('click', () => { playing = false; updateToggle(); show(page - 1); });
+  next.addEventListener('click', () => { playing = false; updateToggle(); show(page + 1); });
+  toggle.addEventListener('click', () => { playing = !playing; updateToggle(); schedule(); });
+  section.addEventListener('focusin', e => {
+    if (controls.contains(e.target) && e.target !== toggle) { playing = false; updateToggle(); stopTimer(); }
+  });
+  section.addEventListener('mouseenter', () => { hovered = true; stopTimer(); });
+  section.addEventListener('mouseleave', () => { hovered = false; schedule(); });
+  document.addEventListener('visibilitychange', schedule);
+  small.addEventListener('change', render);
+  reduced.addEventListener('change', e => { if (e.matches) { playing = false; updateToggle(); stopTimer(); } });
+  render();
+  updateToggle();
+  controls.hidden = false;
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      inView = entries[0].isIntersecting;
+      schedule();
+    }, {threshold: 0.15});
+    observer.observe(viewport);
+  } else { inView = true; schedule(); }
+})();
